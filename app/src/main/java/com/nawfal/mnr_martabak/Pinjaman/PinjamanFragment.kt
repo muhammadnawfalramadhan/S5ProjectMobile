@@ -1,5 +1,6 @@
 package com.nawfal.mnr_martabak.Pinjaman
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -30,6 +31,11 @@ class PinjamanFragment : Fragment() {
         val activity = requireActivity() as AppCompatActivity
         activity.setSupportActionBar(binding.toolbar)
         activity.supportActionBar?.title = getString(R.string.menu_pinjaman)
+
+        // Pertemuan 13: buka layar Pengajuan Pinjaman (CRUD tabel pinjaman di Supabase)
+        binding.btnKelolaPengajuan.setOnClickListener {
+            startActivity(Intent(requireContext(), PengajuanPinjamanActivity::class.java))
+        }
 
         // Ringkasan pinjaman
         val jumlahLunas = jadwal.count { it.lunas }

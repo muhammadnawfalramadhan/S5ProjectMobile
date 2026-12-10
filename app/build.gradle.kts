@@ -55,7 +55,13 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.material)
 
-    // Pertemuan 13: Retrofit + Coroutine (sama seperti materi)
+    // Onboarding indicator
+    implementation("com.tbuonomo:dotsindicator:5.0")
+
+    // Image loader untuk modul galeri foto (Glide)
+    implementation("com.github.bumptech.glide:glide:4.16.0")
+
+    // Modul Pertemuan 12: Retrofit + Coroutine
     implementation("com.squareup.retrofit2:retrofit:2.9.0")
     implementation("com.squareup.retrofit2:converter-gson:2.9.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Formulir pop-up untuk Tambah (Create) dan Ubah (Update) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp">
+
+    <EditText
+        android:id="@+id/inputNama"
+        style="@style/CrudInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:autofillHints=""
+        android:hint="@string/crud_hint_nama"
+        android:inputType="textPersonName" />
+
+    <EditText
+        android:id="@+id/inputJumlah"
+        style="@style/CrudInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:autofillHints=""
+        android:hint="@string/crud_pinjaman_hint_jumlah"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/inputTenor"
+        style="@style/CrudInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:autofillHints=""
+        android:hint="@string/crud_pinjaman_hint_tenor"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/inputKeperluan"
+        style="@style/CrudInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:autofillHints=""
+        android:hint="@string/crud_pinjaman_hint_keperluan"
+        android:inputType="text" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="@font/jakarta_bold"
+        android:text="@string/crud_label_status"
+        android:textColor="@color/siksp_teks_abu"
+        android:textSize="12sp" />
+
+    <Spinner
+        android:id="@+id/spinnerStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/crud_status_pinjaman"
+        android:minHeight="48dp" />
+</LinearLayout>

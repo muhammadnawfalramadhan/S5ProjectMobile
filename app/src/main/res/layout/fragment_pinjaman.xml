@@ -70,6 +70,20 @@
             android:textSize="12sp" />
     </LinearLayout>
 
+    <!-- Pertemuan 13: buka layar CRUD tabel pinjaman (Supabase) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnKelolaPengajuan"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/jakarta_bold"
+        android:text="@string/crud_pinjaman_buka"
+        android:textColor="@android:color/white"
+        app:backgroundTint="@color/siksp_hijau"
+        app:cornerRadius="14dp" />
+
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

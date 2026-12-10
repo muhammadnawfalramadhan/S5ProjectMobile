@@ -145,4 +145,26 @@
     <string name="onboard_desk_2">Ajukan pinjaman ke koperasi dan lihat jadwal angsuran beserta status pembayarannya setiap bulan.</string>
     <string name="onboard_judul_3">Semua Transaksi Tercatat</string>
     <string name="onboard_desk_3">Setoran, penarikan, dan angsuran tersimpan rapi di Riwayat dan bisa difilter berdasarkan tanggal.</string>
+
+    <!-- Pertemuan 13: Register -->
+    <string name="link_daftar">Belum punya akun? Daftar</string>
+    <string name="judul_register">Buat Akun Baru</string>
+    <string name="subjudul_register">Daftar sebagai anggota koperasi</string>
+    <string name="hint_nama_lengkap">Nama lengkap</string>
+    <string name="hint_konfirmasi">Konfirmasi password</string>
+    <string name="btn_daftar">Daftar</string>
+    <string name="link_ke_login">Sudah punya akun? Login</string>
+    <string name="register_kosong">Semua kolom wajib diisi</string>
+    <string name="register_password_pendek">Password minimal 6 karakter</string>
+    <string name="register_password_beda">Konfirmasi password tidak sama</string>
+    <string name="register_sukses">Pendaftaran berhasil, silakan login</string>
+    <string name="register_username_ada">Username sudah dipakai</string>
+    <string name="register_gagal">Pendaftaran gagal (kode %1$d)</string>
+
+
+    <!-- Pertemuan 13: Register ke Supabase -->
+    <string name="username_sudah_dipakai">Username sudah dipakai, coba username lain</string>
+    <string name="registrasi_gagal_kode">Registrasi gagal (kode %1$d)</string>
+    <string name="gagal_koneksi">Tidak bisa terhubung ke server</string>
+
 </resources>

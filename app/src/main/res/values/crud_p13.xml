@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pertemuan 13: semua teks, pilihan dropdown, dan gaya untuk CRUD Simpanan & Pinjaman (Supabase).
+     Dipisah dari strings.xml dan memakai awalan crud_ supaya tidak bentrok dengan teks yang sudah ada. -->
+<resources>
+
+    <!-- Gaya kolom isian pada dialog form -->
+    <style name="CrudInput">
+        <item name="android:fontFamily">@font/jakarta_regular</item>
+        <item name="android:textColor">@color/siksp_teks</item>
+        <item name="android:textColorHint">@color/siksp_teks_abu</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <!-- Pilihan dropdown (Spinner) -->
+    <string-array name="crud_jenis_simpanan">
+        <item>Pokok</item>
+        <item>Wajib</item>
+        <item>Sukarela</item>
+    </string-array>
+    <string-array name="crud_status_pinjaman">
+        <item>Diajukan</item>
+        <item>Disetujui</item>
+        <item>Ditolak</item>
+        <item>Lunas</item>
+    </string-array>
+
+    <!-- Umum -->
+    <string name="crud_tambah">Tambah</string>
+    <string name="crud_edit">Edit</string>
+    <string name="crud_hapus">Hapus</string>
+    <string name="crud_batal">Batal</string>
+    <string name="crud_simpan">Simpan</string>
+    <string name="crud_hapus_judul">Hapus data?</string>
+    <string name="crud_gagal_kode">Gagal (kode %1$d)</string>
+    <string name="crud_gagal_koneksi">Tidak bisa terhubung ke server</string>
+    <string name="crud_hint_nama">Nama anggota</string>
+    <string name="crud_label_jenis">Jenis simpanan</string>
+    <string name="crud_label_status">Status pinjaman</string>
+    <string name="crud_jumlah_data">%1$d data</string>
+
+    <!-- Simpanan -->
+    <string name="crud_simpanan_total">Total Simpanan</string>
+    <string name="crud_simpanan_judul_tambah">Tambah Simpanan</string>
+    <string name="crud_simpanan_judul_ubah">Ubah Simpanan</string>
+    <string name="crud_simpanan_hint_nominal">Nominal (Rp)</string>
+    <string name="crud_simpanan_hint_keterangan">Keterangan</string>
+    <string name="crud_simpanan_kosong">Belum ada data simpanan.\nTekan Tambah untuk menambah data.</string>
+    <string name="crud_simpanan_tidak_valid">Nama wajib diisi dan nominal harus lebih dari 0</string>
+    <string name="crud_simpanan_hapus_pesan">Hapus simpanan %1$s atas nama %2$s?</string>
+    <string name="crud_simpanan_sukses_tambah">Simpanan berhasil ditambahkan</string>
+    <string name="crud_simpanan_sukses_ubah">Simpanan berhasil diubah</string>
+    <string name="crud_simpanan_sukses_hapus">Simpanan berhasil dihapus</string>
+    <string name="crud_simpanan_gagal_muat">Gagal memuat data simpanan</string>
+
+    <!-- Pinjaman -->
+    <string name="crud_pinjaman_buka">Kelola Pengajuan Pinjaman</string>
+    <string name="crud_pinjaman_judul_layar">Pengajuan Pinjaman</string>
+    <string name="crud_pinjaman_total">Total Pengajuan</string>
+    <string name="crud_pinjaman_judul_tambah">Ajukan Pinjaman</string>
+    <string name="crud_pinjaman_judul_ubah">Ubah Pinjaman</string>
+    <string name="crud_pinjaman_hint_jumlah">Jumlah pinjaman (Rp)</string>
+    <string name="crud_pinjaman_hint_tenor">Tenor (bulan)</string>
+    <string name="crud_pinjaman_hint_keperluan">Keperluan</string>
+    <string name="crud_pinjaman_tenor">%1$d bulan</string>
+    <string name="crud_pinjaman_kosong">Belum ada pengajuan pinjaman.\nTekan Tambah untuk mengajukan.</string>
+    <string name="crud_pinjaman_tidak_valid">Nama wajib diisi, jumlah dan tenor harus lebih dari 0</string>
+    <string name="crud_pinjaman_hapus_pesan">Hapus pinjaman atas nama %1$s?</string>
+    <string name="crud_pinjaman_sukses_tambah">Pinjaman berhasil diajukan</string>
+    <string name="crud_pinjaman_sukses_ubah">Pinjaman berhasil diubah</string>
+    <string name="crud_pinjaman_sukses_hapus">Pinjaman berhasil dihapus</string>
+    <string name="crud_pinjaman_gagal_muat">Gagal memuat data pinjaman</string>
+</resources>
