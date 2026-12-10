@@ -41,16 +41,10 @@ class AuthActivity : AppCompatActivity() {
                 editor.putString("username", username)
                 editor.apply()
 
-<<<<<<< HEAD
-                val intent = Intent(this, BaseActivity::class.java)
-                startActivity(intent)
-                finish() // agar tombol back dari BaseActivity tidak kembali ke halaman login
-=======
                 // Arahkan ke halaman Home (BaseActivity dengan bottom navigation)
                 val intent = Intent(this, BaseActivity::class.java)
                 startActivity(intent)
                 finish() // agar tombol back dari Home tidak kembali ke halaman login
->>>>>>> c5cb732a7dd4ea4db5dfcb54b7b25800fb0e7f88
             } else {
                 MaterialAlertDialogBuilder(this)
                     .setTitle(getString(R.string.login_gagal))
